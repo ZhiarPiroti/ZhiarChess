@@ -22,7 +22,7 @@ No neural networks. No transposition tables. No GPU. Pure algorithmic insight.
 1. Generate all legal moves  
 2. Cluster them by board features (material balance, center control, king safety, etc.)  
 3. From each cluster pick only the highest-evaluated move  
-4. Recurse — the search tree shrinks dramatically  
+4. Recurse the search tree shrinks dramatically  
 
 This is **dynamic state clustering**, not traditional pruning.
 
